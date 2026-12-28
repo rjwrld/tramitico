@@ -722,7 +722,7 @@ the rolled-back deployment; a rollback is a deploy.
 
 **A rolled-back app against a migrated database.** The database does not roll back with the
 app. Supabase migrations in `supabase/migrations/` are applied forward with `supabase db
-push` and the previous deployment then runs against the _current_ schema. So the rule is:
+push --remote` and the previous deployment then runs against the _current_ schema. So the rule is:
 
 > **A migration must be compatible with the deployment before it.** If it is not, the
 > release is two steps — deploy the schema change that both versions can run on, then
