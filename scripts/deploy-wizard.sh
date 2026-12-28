@@ -192,7 +192,7 @@ finish() {
 # whole: `_load_env` below reads it back into unexported shell variables, and
 # each child process is handed only the keys it reads — stage 9's
 # `pnpm email:push` SUPABASE_PROJECT_REF and SUPABASE_ACCESS_TOKEN; stage 11
-# (Phase 4) SUPABASE_DB_PASSWORD for `supabase link`/`supabase db push` (the
+# (Phase 4) SUPABASE_DB_PASSWORD for `supabase link`/`supabase db push --remote` (the
 # CLI's own login covers the rest), then SUPABASE_URL,
 # SUPABASE_SERVICE_ROLE_KEY and VOYAGE_API_KEY for `pnpm ingest` (beside
 # EMBEDDINGS_PROVIDER=voyage and INGEST_NO_DOTENV=1, as recrawl.sh sets them,
@@ -472,7 +472,7 @@ say "Needs the Supabase CLI, Voyage key and ~5 minutes. Idempotent; safe to re-r
 say "Skip this stage to hand it to Claude — the same commands, reading ${ENV_FILE}."
 if confirm "Run migration + ingest against production now?"; then
   SUPABASE_DB_PASSWORD="${SUPABASE_DB_PASSWORD:-}" supabase link --project-ref "$SUPABASE_PROJECT_REF"
-  SUPABASE_DB_PASSWORD="${SUPABASE_DB_PASSWORD:-}" supabase db push
+  SUPABASE_DB_PASSWORD="${SUPABASE_DB_PASSWORD:-}" supabase db push --remote
   EMBEDDINGS_PROVIDER=voyage INGEST_NO_DOTENV=1 VOYAGE_API_KEY="$VOYAGE_API_KEY" \
     SUPABASE_URL="$SUPABASE_URL" SUPABASE_SERVICE_ROLE_KEY="$SUPABASE_SERVICE_ROLE_KEY" \
     pnpm ingest

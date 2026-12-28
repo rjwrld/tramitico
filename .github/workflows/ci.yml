@@ -93,7 +93,7 @@ jobs:
         with:
           # Pinned: the stack this lane asserts against is part of the test
           # fixture, and a CLI auto-update is not a reason for a PR to go red.
-          version: 2.105.0
+          version: 3.8.0
       # Only the containers the suites actually dial, named in the CLI's own
       # vocabulary. An `-x` name the CLI does not recognise is a silent no-op:
       # it warns and starts the container anyway, and nothing in CI reads that
