@@ -209,7 +209,7 @@ five test lanes, split by what each one needs.
 | [docs/adr/](docs/adr/README.md)    | the decisions that overturned a default, numbered and dated   |
 | [docs/runbook.md](docs/runbook.md) | what to watch in production and when to roll back             |
 | [eval/README.md](eval/README.md)   | every eval run, and the rules for reading one                 |
-| [CLAUDE.md](CLAUDE.md)             | the working map for coding agents                             |
+| [AGENTS.md](AGENTS.md)             | the working map for coding agents                             |
 
 ## License
 

@@ -4,7 +4,7 @@
 # The worktree setup (scripts/worktree-setup.sh, run by T3 Code on thread
 # create) runs this, so worktrees are keyed by default. The spend guardrail
 # moved to convention: `pnpm test:eval` costs real API calls, so it runs on
-# purpose, not habit (CLAUDE.md, Worktrees). Safe to re-run by hand
+# purpose, not habit (AGENTS.md, Worktrees). Safe to re-run by hand
 # (pnpm env:link) any time.
 #
 # A symlink (not a copy) keeps one source of truth: key rotation in the main

@@ -46,7 +46,7 @@ pnpm dev
 
 `pnpm lint`, `pnpm typecheck` and `pnpm format:check` (Prettier) also run in CI on every
 pull request. The rules for which lane a new test belongs to are in
-[CLAUDE.md](CLAUDE.md#testing).
+[AGENTS.md](AGENTS.md#testing).
 
 ## Conventions
 

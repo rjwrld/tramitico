@@ -1733,7 +1733,7 @@ same corpus, three configurations. Transcripts were written to `eval/transcripts
 > the per-case evidence, the answers themselves and the judges' reasons. Work
 > that needs to _read_ those rows (#289's answer-side omissions, #288's two
 > named failures) has to re-run — one full run, ≈US$5.50. Copy a transcript to
-> the main checkout before removing a worktree (CLAUDE.md, Worktrees).
+> the main checkout before removing a worktree (AGENTS.md, Worktrees).
 
 | Gate (73 cases)                  | `STEPS=off`  | `STEPS_RERANK=pin` | `STEPS_RERANK=off` (shipped) | Gate            |
 | -------------------------------- | ------------ | ------------------ | ---------------------------- | --------------- |
