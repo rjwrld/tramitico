@@ -30,7 +30,7 @@ const AA_TEXT = 4.5;
 const AA_NON_TEXT = 3;
 
 // Resolved relative to this file, not `process.cwd()`: the unit project is the
-// required CI gate and CLAUDE.md says it needs no environment — including no
+// required CI gate and AGENTS.md says it needs no environment — including no
 // assumption about which directory the runner was invoked from.
 const css = readFileSync(
   path.resolve(
