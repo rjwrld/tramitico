@@ -90,7 +90,7 @@ export const MAX_EXPANSION_LENGTH = 1_000;
  * tributarios» is on the list and the rewrite names the sanción.
  *
  * A corpus change therefore changes this prompt, which is the same rule the
- * manifest already carries (CLAUDE.md): the titles are the contract.
+ * manifest already carries (AGENTS.md): the titles are the contract.
  */
 export const CORPUS_INVENTORY: string = manifest.documents
   .map((doc) => `- ${doc.title}${doc.norma ? ` (${doc.norma})` : ""}`)

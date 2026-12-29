@@ -40,7 +40,7 @@ bash scripts/link-env.sh
 link_shared .claude/settings.local.json
 
 # Paid-run transcripts land in the main checkout, which T3 never deletes
-# (CLAUDE.md, Worktrees).
+# (AGENTS.md, Worktrees).
 mkdir -p "$main_checkout/eval/transcripts"
 link_shared eval/transcripts
 
@@ -50,7 +50,7 @@ pnpm install --prefer-offline
 # Playwright chromium — near no-op when the global browser cache has it.
 pnpm exec playwright install chromium
 
-# The local Supabase stack is SHARED across worktrees (CLAUDE.md, Worktrees).
+# The local Supabase stack is SHARED across worktrees (AGENTS.md, Worktrees).
 # Warn about drift; applying a branch's migration to the shared db is a
 # deliberate step, never automatic.
 if supabase status >/dev/null 2>&1; then
